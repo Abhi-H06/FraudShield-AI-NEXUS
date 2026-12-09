@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pymysql
+numpy
+pandas
+scikit-learn
+xgboost
+shap
+reportlab
+
+networkx

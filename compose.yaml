@@ -1,0 +1,9 @@
+services:
+  nexus:
+    build: .
+    ports: ["127.0.0.1:8016:8016"]
+    environment:
+      DATABASE_URL: sqlite:////data/nexus.db
+    volumes: ["nexus-data:/data"]
+volumes:
+  nexus-data:
